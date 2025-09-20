@@ -1,0 +1,5 @@
+{
+  "name": "Personalized AI Trip Planner",
+  "description": "An AI-powered trip planner that dynamically generates personalized travel itineraries. This prototype is designed for the GenExchange Hackathon, addressing the EaseMyTrip problem statement to automate and streamline the holiday booking experience.",
+  "requestFramePermissions": []
+}
